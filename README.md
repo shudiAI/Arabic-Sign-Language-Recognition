@@ -41,6 +41,7 @@ figures/                     # Dataset, architecture, training and evaluation fi
 results/                     # Four trained models, training histories and evaluation CSVs
   splits/                    # Four fixed data partitions
   comparison.csv             # Final evaluation results
+screenshots/                 # Supporting output evidence by team member
 requirements.txt
 README.md
 ```
@@ -53,7 +54,7 @@ README.md
 4. Attach the saved baseline and transfer model artifacts and histories, together with the fixed partitions, as Kaggle inputs before running [the evaluation notebook](notebooks/03_evaluation.ipynb). Follow the notebook's input configuration and adjust Kaggle input paths to match the attached dataset if needed.
 5. Use identical partitions and label mappings across experiments. AASL is used only for external evaluation, not training or tuning.
 
-The four trained `.keras` models and recorded outputs are provided in [results](results). Use [comparison.csv](results/comparison.csv) for the final cross-model evaluation; the baseline and transfer summaries preserve their original experiment outputs. Figures are in [figures](figures).
+The four trained `.keras` models and recorded outputs are provided in [results](results). Use [comparison.csv](results/comparison.csv) for the final cross-model evaluation; the baseline and transfer summaries preserve their original experiment outputs. Figures are in [figures](figures). Supporting output evidence is in [screenshots](screenshots).
 
 [Evaluation notebook on Kaggle](https://www.kaggle.com/code/engmasaheer/03-arsl-evaluation-masaheer)
 
