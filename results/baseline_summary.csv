@@ -1,0 +1,3 @@
+model,arsl_test_acc,arsl_test_f1,aasl_acc,aasl_f1,gap_acc,params
+baseline_noaug,0.984,0.9839,0.2739,0.2639,0.71,329600
+baseline_aug,0.9655,0.9658,0.2056,0.2008,0.7599,329600
