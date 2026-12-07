@@ -30,26 +30,30 @@ This study examines cross-dataset generalization and computational efficiency in
 
 Accuracy gaps use internal and external scores for the same 31 shared ground-truth classes, rather than full internal accuracy. EfficientNetB0 achieved the highest external accuracy; the tested baseline augmentation did not improve generalization.
 
-## Planned repository structure
+## Repository structure
 
-```
+```text
 notebooks/
   01_data_baseline.ipynb
-  02_transfer.ipynb
+  arti402-transfer-learning.ipynb
   03_evaluation.ipynb
-figures/
-results/
-screenshots/
+figures/                     # Dataset, architecture, training and evaluation figures
+results/                     # Four trained models, training histories and evaluation CSVs
+  splits/                    # Four fixed data partitions
+  comparison.csv             # Final evaluation results
 requirements.txt
 README.md
 ```
 
 ## How to reproduce
 
-1. Open the data and baseline notebook in Kaggle, enable GPU and internet access, and follow its dataset input instructions. Run all cells and save the partitions, class mapping and trained baseline models.
-2. Attach the baseline notebook's saved outputs as inputs to the transfer learning notebook. Run all cells and save the trained models and training histories.
-3. Attach the baseline and transfer learning artifacts to the evaluation notebook. Run all cells to reproduce internal and external evaluation and comparison figures.
-4. Use identical saved partitions and label mappings across experiments. Do not use AASL for training or model selection.
+1. Use a Kaggle notebook with GPU and internet access enabled. Review `requirements.txt` for dependencies (TensorFlow 2.21.0 was used in the recorded transfer run; other dependency versions are not locked).
+2. Run [the data and baseline notebook](notebooks/01_data_baseline.ipynb) to reproduce dataset preparation and baseline training. The original fixed partitions are also provided in [results/splits](results/splits).
+3. Attach the baseline outputs, including `arsl_train.csv`, `arsl_val.csv`, `arsl_test.csv` and `aasl_test.csv`, as Kaggle inputs before running [the transfer learning notebook](notebooks/arti402-transfer-learning.ipynb). Keep the shared file names unchanged.
+4. Attach the saved baseline and transfer model artifacts and histories, together with the fixed partitions, as Kaggle inputs before running [the evaluation notebook](notebooks/03_evaluation.ipynb). Follow the notebook's input configuration and adjust Kaggle input paths to match the attached dataset if needed.
+5. Use identical partitions and label mappings across experiments. AASL is used only for external evaluation, not training or tuning.
+
+The four trained `.keras` models and recorded outputs are provided in [results](results). Use [comparison.csv](results/comparison.csv) for the final cross-model evaluation; the baseline and transfer summaries preserve their original experiment outputs. Figures are in [figures](figures).
 
 [Evaluation notebook on Kaggle](https://www.kaggle.com/code/engmasaheer/03-arsl-evaluation-masaheer)
 
@@ -60,6 +64,6 @@ README.md
 - Howard et al. (2019), Searching for MobileNetV3: https://doi.org/10.1109/ICCV.2019.00140
 - Tan and Le (2019), EfficientNet: https://proceedings.mlr.press/v97/tan19a.html
 
-## Status
+## Reproducibility note
 
-Repository assembly in progress. File paths, dependency versions and exact notebook input/output instructions will be verified against the final uploaded files before submission.
+The notebooks, fixed partitions, trained models and recorded evaluation outputs are included. A fresh end-to-end rerun from this repository has not been independently verified.
