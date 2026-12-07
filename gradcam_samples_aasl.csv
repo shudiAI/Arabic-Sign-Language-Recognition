@@ -1,0 +1,13 @@
+dataset,image_path,model,true_class,predicted_class,correct,feature_layer
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Sad/Sad_205.jpg,baseline_noaug,saad,gaaf,False,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Sad/Sad_205.jpg,efficientnetb0,saad,saad,True,top_activation
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Alef/Alef_160.jpg,baseline_noaug,aleff,ghain,False,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Alef/Alef_160.jpg,efficientnetb0,aleff,aleff,True,top_activation
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Teh/Teh_129.jpg,baseline_noaug,taa,taa,True,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Teh/Teh_129.jpg,efficientnetb0,taa,taa,True,top_activation
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Beh/Beh_274.jpg,baseline_noaug,bb,ra,False,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Beh/Beh_274.jpg,efficientnetb0,bb,meem,False,top_activation
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Teh/Teh_131.jpg,baseline_noaug,taa,kaaf,False,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Teh/Teh_131.jpg,efficientnetb0,taa,bb,False,top_activation
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Theh/Theh_285.jpg,baseline_noaug,thaa,kaaf,False,dropout_6
+aasl,/kaggle/input/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset/RGB ArSL dataset/Theh/Theh_285.jpg,efficientnetb0,thaa,kaaf,False,top_activation

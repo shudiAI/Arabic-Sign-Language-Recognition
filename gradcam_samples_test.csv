@@ -1,0 +1,13 @@
+dataset,image_path,model,true_class,predicted_class,correct,feature_layer
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/thaa/THAA (1379).jpg,baseline_noaug,thaa,thaa,True,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/thaa/THAA (1379).jpg,efficientnetb0,thaa,thaa,True,top_activation
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/yaa/YAA (138).jpg,baseline_noaug,yaa,yaa,True,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/yaa/YAA (138).jpg,efficientnetb0,yaa,yaa,True,top_activation
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/ra/RA (974).jpg,baseline_noaug,ra,ra,True,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/ra/RA (974).jpg,efficientnetb0,ra,ra,True,top_activation
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/nun/Nun (35).JPG,baseline_noaug,nun,laam,False,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/nun/Nun (35).JPG,efficientnetb0,nun,laam,False,top_activation
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/meem/MEEM (27).JPG,baseline_noaug,meem,la,False,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/meem/MEEM (27).JPG,efficientnetb0,meem,ya,False,top_activation
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/ta/TA (1210).jpg,baseline_noaug,ta,ta,True,dropout_6
+test,/kaggle/input/datasets/gannayasser/arabic-alphabets-sign-language-dataset-arasl/ArASL_Database_54K_Final/ArASL_Database_54K_Final/ta/TA (1210).jpg,efficientnetb0,ta,dha,False,top_activation
